@@ -1,4 +1,5 @@
 Welcome to the JavascriptPracticeExamples wiki!
+
 YOUTUBE CHANNEL:
 https://www.youtube.com/c/WebDevJunkie/videos
 
